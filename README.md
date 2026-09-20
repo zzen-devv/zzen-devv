@@ -95,25 +95,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=zzen-devv&show_icons=true&bg_color=F4F9FF&title_color=4A7FA8&text_color=6A90A8&icon_color=7AB8E8&border_color=B8D8F0&rank_icon=github&include_all_commits=true" height="165"/>
-&nbsp;&nbsp;
 <img src="https://streak-stats.demolab.com/?user=zzen-devv&background=F4F9FF&border=B8D8F0&ring=7AB8E8&fire=FFD4B8&currStreakLabel=4A7FA8&sideLabels=6A90A8&dates=8AAAC4&currStreakNum=4A7FA8&sideNums=4A7FA8&stroke=B8D8F0" height="165"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zzen-devv&layout=compact&bg_color=F4F9FF&title_color=4A7FA8&text_color=6A90A8&border_color=B8D8F0&langs_count=8" width="420"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=zzen-devv&bg_color=F4F9FF&color=4A7FA8&line=7AB8E8&point=5890B8&area=true&area_color=C8E0FF&hide_border=false&border_color=B8D8F0&radius=6" width="96%"/>
 
 </div>
 
